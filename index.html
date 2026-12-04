@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Localpay — মার্চেন্ট পেমেন্ট গেটওয়ে ড্যাশবোর্ড (ডেমো)</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="topbar" id="public-topbar">
+  <div class="wrap topbar-inner">
+    <button class="brand" data-nav="home"><span class="brand-mark">Local<em>pay</em></span></button>
+    <nav class="main-nav">
+      <button data-nav="home" class="nav-link is-active">হোম</button>
+      <button data-nav="login" class="nav-link">লগইন</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- HOME -->
+<section id="view-home" class="view is-active">
+  <section class="hero wrap">
+    <div class="hero-copy">
+      <p class="eyebrow">মার্চেন্টদের জন্য পেমেন্ট ইনফ্রাস্ট্রাকচার</p>
+      <h1>আপনার দোকানের পেমেন্ট, <span>এক ড্যাশবোর্ডে গোছানো।</span></h1>
+      <p class="lede">Localpay মার্চেন্টদের জন্য লেনদেন, রিপোর্ট ও রিফান্ড দেখার একটা ডেমো ড্যাশবোর্ড — ডিজাইন ও ইন্টারফেস দেখানোর উদ্দেশ্যে তৈরি।</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" data-nav="login">ড্যাশবোর্ড দেখুন</button>
+        <a href="#features" class="btn btn-ghost">ফিচার দেখুন</a>
+      </div>
+      <p class="demo-note">এটি একটি ডেমো সাইট — এখানে কোনো বাস্তব পেমেন্ট প্রসেসিং বা টাকা লেনদেন হয় না।</p>
+    </div>
+
+    <div class="hero-card" aria-hidden="true">
+      <div class="code-mock">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <pre><code>POST /v1/checkout
+{
+  "amount": 1200,
+  "currency": "BDT",
+  "order_id": "ORD-8841"
+}
+
+→ <span class="code-ok">status: succeeded</span></code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats wrap">
+    <div class="stat"><strong>৯৮.৭%</strong><span>সফল লেনদেনের হার (ডেমো)</span></div>
+    <div class="stat"><strong>৪টি</strong><span>পেমেন্ট মাধ্যম সাপোর্ট</span></div>
+    <div class="stat"><strong>২৪/৭</strong><span>রিপোর্ট অ্যাক্সেস</span></div>
+  </section>
+
+  <section id="features" class="services wrap">
+    <h2>মার্চেন্ট ড্যাশবোর্ডে যা পাবেন</h2>
+    <div class="service-grid">
+      <article class="service big">
+        <h3>রিয়েল-টাইম লেনদেন তালিকা</h3>
+        <p>প্রতিটি অর্ডারের স্ট্যাটাস, পরিমাণ ও মাধ্যম একনজরে — ফিল্টার ও সার্চসহ।</p>
+      </article>
+      <article class="service">
+        <h3>বিক্রির প্রবণতা</h3>
+        <p>দৈনিক ও সাপ্তাহিক বিক্রির গ্রাফ দিয়ে ব্যবসার ধারা বোঝা সহজ হয়।</p>
+      </article>
+      <article class="service">
+        <h3>রিফান্ড ব্যবস্থাপনা</h3>
+        <p>রিফান্ড অনুরোধ দেখুন ও অবস্থা ট্র্যাক করুন একই জায়গা থেকে।</p>
+      </article>
+      <article class="service">
+        <h3>API কী ব্যবস্থাপনা</h3>
+        <p>টেস্ট ও লাইভ কী আলাদাভাবে দেখুন, প্রয়োজনে নতুন করে জেনারেট করুন।</p>
+      </article>
+    </div>
+  </section>
+</section>
+
+<!-- LOGIN -->
+<section id="view-login" class="view">
+  <div class="wrap auth-wrap">
+    <div class="auth-card">
+      <p class="eyebrow" style="text-align:center">মার্চেন্ট লগইন</p>
+      <form id="form-signin" class="auth-form is-active" style="display:flex">
+        <label>মার্চেন্ট ইমেইল
+          <input type="email" placeholder="shop@example.com" required>
+        </label>
+        <label>পাসওয়ার্ড
+          <input type="password" placeholder="••••••••" required>
+        </label>
+        <button type="submit" class="btn btn-primary btn-block">ড্যাশবোর্ডে প্রবেশ করুন</button>
+        <p class="auth-note">ডেমো: যেকোনো তথ্য দিয়ে জমা দিলেই ড্যাশবোর্ড দেখা যাবে।</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- DASHBOARD -->
+<section id="view-dashboard" class="view">
+  <div class="dash-shell">
+    <aside class="sidebar">
+      <button class="brand sidebar-brand" data-nav="home"><span class="brand-mark">Local<em>pay</em></span></button>
+      <nav class="side-nav">
+        <button class="side-link is-active" data-tab="overview">ওভারভিউ</button>
+        <button class="side-link" data-tab="transactions">লেনদেন</button>
+        <button class="side-link" data-tab="refunds">রিফান্ড</button>
+        <button class="side-link" data-tab="apikeys">API কী</button>
+      </nav>
+      <button class="btn btn-ghost sidebar-logout" data-nav="home">লগআউট</button>
+    </aside>
+
+    <section class="dash-main">
+      <div class="dash-topbar">
+        <div>
+          <p class="eyebrow">মার্চেন্ট ড্যাশবোর্ড</p>
+          <h2 id="dash-greeting">স্বাগতম</h2>
+        </div>
+        <span class="range-pill">আজ, ০৫ ডিসেম্বর ২০২৬</span>
+      </div>
+
+      <!-- Overview tab -->
+      <div class="dash-tab is-active" id="tab-overview">
+        <div class="dash-cards">
+          <div class="dash-card balance">
+            <span>আজকের মোট বিক্রি</span>
+            <strong>৳ ৭৮,৩৪০</strong>
+          </div>
+          <div class="dash-card">
+            <span>সফল লেনদেন</span>
+            <strong>২১৬ টি</strong>
+          </div>
+          <div class="dash-card">
+            <span>রিফান্ড হয়েছে</span>
+            <strong>৳ ১,৯৫০</strong>
+          </div>
+        </div>
+
+        <div class="chart-card">
+          <h3>গত ৭ দিনের বিক্রি (ডেমো ডেটা)</h3>
+          <div class="bars">
+            <div class="bar" style="--h:52%"><span>শনি</span></div>
+            <div class="bar" style="--h:68%"><span>রবি</span></div>
+            <div class="bar" style="--h:40%"><span>সোম</span></div>
+            <div class="bar" style="--h:75%"><span>মঙ্গল</span></div>
+            <div class="bar" style="--h:60%"><span>বুধ</span></div>
+            <div class="bar" style="--h:88%"><span>বৃহস্পতি</span></div>
+            <div class="bar" style="--h:70%"><span>শুক্র</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Transactions tab -->
+      <div class="dash-tab" id="tab-transactions">
+        <div class="dash-table-wrap">
+          <h3>সাম্প্রতিক লেনদেন</h3>
+          <table class="dash-table">
+            <thead><tr><th>অর্ডার আইডি</th><th>মাধ্যম</th><th>পরিমাণ</th><th>অবস্থা</th></tr></thead>
+            <tbody>
+              <tr><td>ORD-8841</td><td>কার্ড</td><td>৳ ১,২০০</td><td><span class="tag ok">সফল</span></td></tr>
+              <tr><td>ORD-8840</td><td>মোবাইল ব্যাংকিং</td><td>৳ ৫৫০</td><td><span class="tag ok">সফল</span></td></tr>
+              <tr><td>ORD-8839</td><td>কার্ড</td><td>৳ ৩,৪০০</td><td><span class="tag pending">প্রসেসিং</span></td></tr>
+              <tr><td>ORD-8838</td><td>নেট ব্যাংকিং</td><td>৳ ৯০০</td><td><span class="tag fail">ব্যর্থ</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Refunds tab -->
+      <div class="dash-tab" id="tab-refunds">
+        <div class="dash-table-wrap">
+          <h3>রিফান্ড অনুরোধ</h3>
+          <table class="dash-table">
+            <thead><tr><th>অর্ডার আইডি</th><th>পরিমাণ</th><th>কারণ</th><th>অবস্থা</th></tr></thead>
+            <tbody>
+              <tr><td>ORD-8810</td><td>৳ ৭৫০</td><td>পণ্য ফেরত</td><td><span class="tag ok">সম্পন্ন</span></td></tr>
+              <tr><td>ORD-8799</td><td>৳ ১,২০০</td><td>ডুপ্লিকেট চার্জ</td><td><span class="tag pending">পর্যালোচনায়</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- API keys tab -->
+      <div class="dash-tab" id="tab-apikeys">
+        <div class="dash-table-wrap">
+          <h3>API কী (ডেমো মান)</h3>
+          <div class="api-row"><span>টেস্ট কী</span><code>lp_test_8f93a2demo</code></div>
+          <div class="api-row"><span>লাইভ কী</span><code>lp_live_••••••••demo</code></div>
+          <p class="auth-note">বাস্তব API কী নয় — শুধু UI প্রদর্শনের জন্য।</p>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" id="public-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <span class="brand-mark small">Local<em>pay</em></span>
+      <p>মার্চেন্ট পেমেন্ট ড্যাশবোর্ডের ডেমো সংস্করণ।</p>
+    </div>
+    <div class="footer-contact">
+      <h4>যোগাযোগ</h4>
+      <p>সাপোর্ট: support@localpay.example</p>
+    </div>
+  </div>
+  <p class="footer-bottom">© 2026 Localpay — শুধুমাত্র প্রদর্শনী ও শেখার উদ্দেশ্যে তৈরি।</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
